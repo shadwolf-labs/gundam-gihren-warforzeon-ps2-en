@@ -1,0 +1,479 @@
+# Movie subtitles: "## movie", then "first Japanese words as large-v3 wrote them | English". tools/subtime.py turns this into movies.json (times from the word times).
+# A line "=start-end | English" gives the times itself. Corrections of the speech recognition: docs/DECISIONS.md
+## M00_M00
+=0.4-2.9 | Special News
+=3.3-5.3 | Now, a new One Year War will be told.
+=14.1-15.7 | More than 30 machines in all
+=15.9-17.8 | The ground war of the One Year War, realistically recreated!!
+=28.7-30.3 | Mission Mode
+=49.4-51.0 | Work together with your allies
+=51.1-52.8 | Make full use of formations!
+=66.9-68.5 | Choose machines and weapons to suit the situation
+=78.2-79.8 | Beautiful, powerful battle scenes
+=118.4-120.0 | A full-featured versus mode!!
+=133.3-134.9 | Fight veteran pilots and units!
+=149.9-152.1 | Now the battlefield calls you once more.
+=157.5-162.0 | For PlayStation 2. On sale this summer.
+## M00_M01
+宇宙世紀 | January 3, Universal Century 0079.
+地球から最も | Side 3, the space colony farthest from Earth, declared itself the Principality of Zeon
+地球連邦政府に独立 | and was about to wage a war of independence against the Earth Federation Government.
+父上、 | Father, today at 7:20, our Zeon forces will declare war on the Earth Federation Government.
+すでに | Units under Dozle are already prepared to strike the Federation fleet
+攻撃を仕掛ける手筈 | the moment war is declared.
+奇襲か | A surprise attack? Can we win?
+ご覧 | Please look.
+連邦艦隊への | Together with the attack on the Federation fleet, units under Kycilia will take Granada.
+グラナダ制圧後 | Once Granada is ours, we will attack Sides 1, 2 and 4,
+確保した | and drop a captured colony on Jaburo.
+確かに | True, dropping a colony would silence even Jaburo.
+で、目的は | And your aim? What do you mean to achieve by winning?
+人類は | Mankind has grown too numerous.
+地球に寄生 | Bureaucrats who live off the Earth, masses who only devour its resources... we need them no longer.
+申し訳 | Sovereign, Your Majesty, please approve the plan.
+## M00_M02
+地球連邦政府並びに | To the Earth Federation Government, and to all who live on Earth:
+私は | I am Gihren Zabi, Supreme Commander of the Principality of Zeon.
+地球連邦政府は | The Federation Government drove us out into space and has ruled space from the ground.
+そして | And only so that a handful of the elite could satisfy their own greed,
+はい、我々 | we Spacenoids have gone on being robbed of our freedom.
+だが | But this history of humiliation ends here and now!
+腐敗した | To crush the corrupt Federation Government and win true independence for the Spacenoids,
+我らジオン | we, the Principality of Zeon, declare war on the Earth Federation Government!
+ジオン公国の宣戦 | With the Principality of Zeon's declaration of war, history began to move.
+その戦いの果て | What lies at the end of the fighting? What will this war bring to mankind?
+人類史上 | The greatest war in human history was about to begin.
+## M00_M03
+連邦艦隊を | Having defeated the Federation fleet, the Zeon forces needed a colony for Operation British.
+スペースコロニーに | They began attacking the space colonies.
+わずかに | The few escort units left resisted desperately,
+モビルスーツの | but were helplessly destroyed by the mobile suits.
+=28.7-30.4 | Why...?
+=31.8-34.2 | Why do a thing like this...?
+=38.3-41.0 | I...
+=49.6-51.7 | I didn't know!
+=51.9-55.9 | I didn't know it was poison gas!
+そして | In just 40 hours of fighting, three Sides were annihilated,
+28億 | and 2.8 billion lives were lost.
+## M00_M04
+ブリティッシュ | Operation British: Zeon's sure path to victory, overturning a 30-to-1 gap in national strength.
+これは | This is the iron hammer of judgment on the foolish citizens of Earth.
+神の | Before the fire of Megiddo loosed by God, they will surely yield.
+強大な | The space colony, now a colossal warhead, began to move.
+目標は | Its target: Jaburo, Federation Forces headquarters in South America.
+戦いは | The war was about to enter a new phase.
+## M00_M05
+コロニーは | The colony broke through the atmosphere and began its fall to Earth.
+この時 | At this moment, Zeon was certain of victory. However...
+総帥 | Supreme Commander, the falling colony has begun to break up! It is veering far off course!
+ギレン | Gihren, this you could not foresee.
+はい。 | No. But Father, we cannot let it end like this.
+貴公 | You mean to go on with this?
+ジャブローを | Striking Jaburo is our only way to survive.
+ブリティッシュ | Operation British will continue.
+## M00_M06
+ジオンは残された | Zeon gathered its remaining strength and took one last gamble.
+敗戦を | The Federation Forces, despite defeat after defeat, still held overwhelming strength.
+ジオンは勝利 | Could Zeon win against them?
+ジオンの巨人 | We can't let Zeon's giants advance any farther. All ships, launch!
+この動き | Those movements... Their commander is Revil. A worthy opponent.
+攻撃を | Begin the attack!
+## M00_M07
+ルームに | The Battle of Loum ended in an overwhelming victory for Zeon.
+ジオンの新兵器 | Zeon's new weapon, the mobile suit, overpowered the stronger Federation Forces
+ブリティッシュ | and won a triumph that made up for the failure of Operation British.
+=36.9-40.6 | Supreme Commander, the Tri-Stars have captured Revil!
+=40.8-41.9 | Is that true?
+=42.0-44.3 | Yes, there is no doubt about it.
+この報告 | At this report, Gihren Zabi was convinced of victory
+連邦政府との | and decided to conclude an armistice with the Federation Government.
+## M00_M08
+ルームの | After the Battle of Loum, Zeon began moving toward an armistice.
+相次ぐ | With victory after victory, and with Revil captured,
+連邦政府との | it judged that talks with the Federation Government would go in its favor.
+我ら優秀 | Before us, the superior people of Zeon, even the Federation Government with all its numbers
+無謀の | is nothing but a disorderly mob!
+おめでとう | Sieg Zeon!
+条約交渉を | The speech given before the talks raised the spirits of the people of Zeon,
+人々は | and they were certain they had won the war.
+しかし | But that certainty was overturned by the worst possible event.
+まさに | Just as the Antarctic Treaty was about to be signed,
+ジオンの捕虜 | Revil, who had been Zeon's prisoner, made a miraculous return.
+私は | I have seen Zeon's inner state closely with these very eyes.
+我々も | We are suffering, but so is Zeon. They have far too few soldiers left!
+交渉の | The escape of Revil, their trump card in the talks,
+その演説 | spoke of Zeon's difficulties even more than his speech did.
+この皮肉 | By this irony, the talks that day ended with only a few military agreements,
+ジオンと連邦の | and the bloody war between Zeon and the Federation would only grow fiercer.
+## M00_M09
+宇宙世紀 | March 1, Universal Century 0079.
+南極に | On this day, over a month after the treaty talks in Antarctica had failed,
+ジオン公国は | the Principality of Zeon was about to begin its descent on Earth.
+地球侵攻作戦 | The invasion of Earth is going well.
+月面から | Mass driver attacks from the lunar surface have completely disabled the air defenses on the ground.
+大した | How very confident. But the Federation is not to be taken lightly.
+私は | I am only stating the facts.
+兄貴 | Brother, the units from Solomon have reached the drop point.
+合図が | They'll drop as soon as the signal is given.
+資源採掘 | The resource mining units are ready too.
+地球方面 | The Earth Attack Force has finished forming up as well.
+各部隊 | All units appear to be ready. Your decision, please.
+うーん | Hmm... Very well. But failure will not be forgiven.
+ドズル | Dozle, you heard him. Begin the operation.
+了解 | Understood! I'll teach those Federation troops lounging on the ground to fear Zeon!
+## M00_M10
+地球降下部隊 | The first wave of the Earth drop force has taken Odessa.
+引き続き | Go on and begin the second descent operation.
+はい。予定 | Yes. If we secure the North American grain belt as planned,
+慣れぬ | even fighting on unfamiliar ground will become somewhat easier.
+ん? | Good. I leave it to you.
+ガルマ | Garma, you heard him. Begin the operation at once.
+アネウエ | Fulfill your duty as commander of the Earth Attack Force.
+はい。お任せ | Yes. Leave it to me, Sister.
+こう焦る | Don't rush for glory. Think first of carrying out the operation.
+私とて | I, too, am a man of the Zabi family. There is no need to worry. Please wait for good news.
+## M00_M11
+ニュース | We bring you a news flash. The Earth drop force has taken North America.
+詳細は | Details are not yet known, but the attack force led by the commander of the Earth Attack Force,
+ガルマザビ | His Excellency Garma Zabi, is said to have crushed the larger Federation Forces.
+ガルマ司令 | Commander Garma is a son of Sovereign Degwin, and though a great future awaits him,
+兵士たちと | he fights on the front lines together with the soldiers.
+兵士たちの | The soldiers praise him as a hero fully the equal of His Excellency Dozle Zabi,
+ドズル | who won the great victory at the Battle of Loum.
+## M00_M12
+地球侵攻 | We have nearly achieved the first goal of the Earth invasion: securing resources.
+今後も | We will continue the invasion as planned.
+だが兄貴 | But Brother, it's not good to drag out the fighting. Some soldiers are already longing for space.
+今なら | Their morale is still high. Shouldn't we attack Jaburo first?
+しかし、勢い | However, momentum alone does not win wars.
+しかし! | But...!
+連邦の | We also have information on Federation mobile suit development. We should proceed with care.
+V作戦と | Operation V, they call it?
+はい | Yes.
+連邦のモビルスーツなど | Federation mobile suits? I'll defeat them for you.
+頼もしい | How reassuring. But you are the one who will carry Zeon's future.
+=57.6-60.3 | Just don't do anything rash.
+あははは | Hahaha. You never change, Father. I, too, am a soldier of Zeon.
+親の | I don't want people to say I rose on my father's name. I will do my part.
+V作戦、か | Operation V...
+## M00_M13
+部下が | I have footage that my men brought back.
+情報収集 | The Zakus sent to gather information got into combat inside Side 7.
+連邦の | The Federation's mobile suits appear to have incredible capabilities.
+また | We also estimate, from the parts our Zakus destroyed,
+連邦のモビルスーツは3 | that there are at least three types of Federation mobile suits.
+## M00_M14
+ガルマ | Word of Garma Zabi's death was sent at once to the Zeon homeland.
+レギン | It is said that when Sovereign Degwin heard the news, he dropped his cane without a word.
+ガルマの死を無駄 | We cannot let Garma's death be in vain. The honor of the Zabi family is at stake.
+犬死に | It must not end as a pointless death.
+ギレン | Gihren, I only want Garma's death to...
+遅く | We are late, Father.
+おう | Ah, you two came quickly.
+残念 | What a pity. To think our Garma fell to a Federation mobile suit...
+兄貴 | Brother, I still can't believe it. I keep thinking he'll show his face any moment.
+過去を | Dwelling on the past will not win the war, Dozle.
+うう | Ugh... But he was the one who might have become a general great enough to command even me!
+ああ | Yes, it is as Dozle says. That is why, Gihren...
+ごめん | Will you not pray for Garma's soul, quietly and with all due respect?
+## M00_M15
+我々は | We believed that the new battleship, the Trojan Horse,
+モクバに | and the three types of mobile suits aboard it were what Operation V really was.
+しかし | However, our investigation showed that these weapons are only prototypes
+実戦データの | built to gather combat data.
+つまり | In other words, the true purpose of Operation V is to collect combat data with these prototypes,
+運用 | establish how to use them, and feed that data back into mass-producing mobile suits.
+それを | As if to confirm this, around the time the Trojan Horse appeared,
+前線 | sightings of Federation mobile suits multiplied at the front,
+既に | and we also have reports that they are already succeeding in mass production.
+これが | This is all we have uncovered about Operation V.
+## M00_M16
+オデッサ作戦 | The Odessa Operation:
+資源の | a great Federation counteroffensive to cut the lifeline of resource-poor Zeon
+同時に | and at once transform the military balance between Zeon and the Federation in Europe.
+狙いは | So they are after Odessa?
+そのよう | So it seems.
+だが | But the front stretches across the whole Earth. How much can Odessa alone be worth?
+価値は | Worth is something one creates. There are any number of ways to use it.
+なるほど | I see. Do you have a plan?
+お任せ | Leave it to me.
+## M00_M17
+地球連邦軍 | The Earth Federation Forces had rebuilt the space fleet they lost at the Battle of Loum
+大規模 | and were about to launch a great counteroffensive in space.
+連邦艦隊は | The Federation fleet will most likely attack Solomon. But do not worry, Dozle.
+キシリア | Kycilia, you can send reinforcements?
+無論 | Of course. I will send all the forces I can.
+戦いは | War is all about numbers, Brother! Just send me the forces at A Baoa Qu right now!
+偉そうに | Before you sit there so high and mighty, do something to help us win!
+振り向ける | I am having them prepare to sortie so they can be sent.
+あとは | All you need to do is carry out the operation as ordered, Dozle. You too, Kycilia.
+はい、兄上 | Yes. And you as well, Brother.
+ドズル、支 | Dozle, hold the line, and Zeon will win.
+ふん | Hmph!
+## M00_M18
+宇宙基地 | The space base, Luna II.
+地球の | To the Zeon forces, now in control of most of the Earth, this base had very little strategic value.
+だが | But Gihren Zabi found another value in Luna II, for the capture of Jaburo Base.
+ジオン軍は | The Zeon forces begin their attack on Luna II.
+対する | The Federation Forces, for their part, gathered their remaining strength there.
+スペースノイドの | Zeon, fighting for the independence of the Spacenoids. The Federation, trying to stop them.
+お互い | The battle that would decide the fate of both was about to begin.
+## M00_M19
+ルマ2 | With Luna II lost, the Federation no longer had the power to stop the mass driver attacks.
+計画通り | As planned, Jaburo's air defenses fell completely silent, and it lay defenseless before Zeon.
+ルナー2 | The bombardment from Luna II has dealt the Earth Federation Forces a decisive blow.
+いかほど | Whatever strength they have left is already a mere shell.
+あえて | I will dare to say it: they are dregs!
+それら | I assure you that such a feeble rabble cannot threaten us.
+サイド3が | In the years since Side 3 declared its independence, we who live in space have demanded freedom.
+何度 | How many times have we been trampled underfoot?
+だが | But the Federation has no more soldiers. No one will bind us any longer.
+地球に | Let us teach a lesson to the fools of the Federation Government who infest the Earth!
+私たちの | The might of Zeon, the superior race! Begin the descent operation on Jaburo!
+## M00_M20
+地球連邦軍本部 | Jaburo, headquarters of the Earth Federation Forces.
+ジオンの侵攻 | The impregnable fortress that had held off Zeon's invasion finally fell.
+ジャブローを | Without Jaburo, the Federation Government had no strength left to fight,
+ついにジオン | and the Principality of Zeon won its independence at last.
+そして | The Earth Sphere came under the rule of Gihren Zabi,
+有料 | and the plan for its domination by a superior race was put into action.
+それが | Whether that was just or evil, perhaps only those who live in later ages can judge.
+ようやく | The first light of the war's end, seen at last. People could only cling to that single ray
+このひととき | and pray that this moment of peace would last forever.
+宇宙世紀 | The Universal Century had only just begun.
+ジオン独立 | The War for Zeon Independence:
+多くの | this tragedy that took so many lives will also be buried under still greater sorrows,
+やがて | and in time fade into a mere record called history.
+だが | But this tragedy must not be forgotten. It must never be allowed to fade.
+9世紀 | So that we may see a world without conflict, which the people of the old century could never attain.
+## M00_M21
+我々は | We have lost a hero. But does this mean defeat?
+否 | No! It is the beginning!
+地球連邦に | Compared to the Earth Federation, Zeon's national strength is less than one thirtieth.
+にも | In spite of that, how have we been able to fight on to this day?
+諸君!我 | My people! It is because the war aims of our Principality of Zeon are just!
+私の | My brother Garma Zabi, whom you loved so well, is dead. Why?
+諸君の | Your fathers and your sons died too, before the Federation's thoughtless resistance.
+この悲しみ | We must not forget this sorrow, nor this anger! Garma showed us that with his death!
+国民よ、悲 | People, turn your sorrow into anger and rise! Rise, my people!
+我らジオン | Never forget that we, the people of Zeon, are the chosen people!
+有料 | We, the superior race, are the ones who can save mankind!
+=70.6-73.3 | Sieg Zeon!
+=74.0-82.4 | Sieg Zeon! Sieg Zeon! Sieg Zeon!
+## M00_M22
+人類は | Only when ruled and guided by us, the chosen and superior people of Zeon,
+初めて | can mankind survive forever.
+地球連邦の | To teach the incompetents of the Earth Federation a lesson,
+明日の | and for the sake of tomorrow, we, the people of Zeon, must rise!
+## M00_M24
+宇宙世紀 | April 1, Universal Century 0079.
+開戦から | Three months into the war, half of the Earth was under Zeon control.
+ジオン軍の | The Zeon descent operation came on with terrible force,
+モビルスーツを持たない | and the Federation, without mobile suits, had no means to stop the invasion.
+将軍 | General! What is the meaning of this?
+血のり | Zeon is pushing us back even on the ground, where we should have the advantage!
+ルームで | You suffered a crushing defeat at Loum, and we still made you supreme commander.
+それなり | I would like to see some results for it.
+前にも | As I have told you before, we are losing because of Zeon's mobile suits.
+それを | Without them, we could never defeat Zeon...
+泣き言 | Enough whining! What we need is results! An effective measure!
+一つ | I have just one plan. We must fight on the same footing.
+V作戦、新型 | Operation V: a plan to develop a new type of mobile suit.
+ジオンのモビルスーツに | The only means of countering Zeon's mobile suits: Operation V.
+連邦軍 | The Federation Forces' plan for certain victory.
+レベル | General Revil overrode those who opposed him and forced Operation V through.
+そして | And from this day on, the Federation Forces' counterattack begins.
+## M01_M25
+何とか | We seem to have won somehow, but we lost many soldiers in this battle.
+どのような | Whatever the sacrifice, our forces must not yield to Zeon.
+はい | Yes, sir.
+陸軍 | If the army goes on losing, Revil will laugh at us. We must win, whatever it takes.
+連邦軍は | The Federation Forces had won their first victory of this war.
+戦略的 | It was a small victory at a remote base of little strategic value,
+開戦 | but for the Federation Forces, who had known only defeat since the war began,
+この勝利は | it was a great victory that nothing could replace.
+無理な | It seems their reckless expansion has cost them.
+確かに | Zeon's mobile suits are excellent, it's true, but they are too few to hold every front.
+わずか | Little by little, the front is turning in our favor.
+モビルスーツの | Once mobile suits are in mass production, our victory will come into sight.
+それまで | Until then, we must hold out at any cost.
+現状 | Even with our present forces, we can at least hold the front.
+厳しい | It will be a hard fight.
+## M01_M26
+連邦軍は | The Federation Forces were turning the tide of the war.
+地球侵攻 | The Zeon forces had overrun the ground in their invasion of Earth,
+急激 | but the sudden growth of the front and unfamiliar ground combat had exhausted them utterly.
+だが | But their exhaustion was not the only reason the Federation was winning.
+スペースノイドごとき | Mere Spacenoids setting foot on the soil of Earth? It must not be allowed!
+早々に | We must drive these vermin off the surface at once.
+スペースノイドを | Officers who despised the Spacenoids,
+故郷を | soldiers driven from their homes and robbed of the ones they loved:
+このジオン | their merciless way of fighting the Zeon soldiers
+連邦の | was the driving force behind the Federation's counteroffensive.
+長く | A war that drags on. It plants hatred in people's hearts and casts a dark shadow over the world.
+つらい | A bitter fight. We must end this war as soon as we can.
+一刻も早くな | As soon as we can.
+## M01_M27
+V作戦に | The mobile suit completed through Operation V was astonishing, far surpassing Zeon's Zaku.
+これが | So this is our own mobile suit?
+すごい | It is quite something.
+しかしV | But with the budget spent on Operation V, could we not have rebuilt our forces much faster?
+ゴップ | I see Admiral Gopp's point, but would that not just mean defeat after defeat?
+しかし... | But...
+既に | Operation V is already in motion. Our chance to win will come before long, too.
+## M01_M28
+ルナツー | When General Revil received the report from Luna II, he could not believe his eyes.
+軍事機密 | The top secret Operation V had been attacked by the Red Comet,
+それを | and those who had stopped him were boys and girls not yet of age.
+さらに | What's more, a 15-year-old boy with no combat experience
+ガンダムを | had piloted the Gundam and defeated three of Zeon's Zakus.
+つまり | In other words, General, you mean to leave White Base in the hands of civilians?
+うん | Yes. We have no forces to spare for Luna II now.
+V作戦の成果 | They will have to bring the fruits of Operation V here to Jaburo with their own hands.
+無謀 | Is that not reckless? All of Operation V could fall into Zeon's hands.
+彼らは | They drove off the Red Comet. I would rather believe in that possibility.
+仕方 | It can't be helped. Civilians on White Base... I hope they don't become a nuisance.
+## M01_M29
+ヨーロッパ | The plan for a European counteroffensive: the Odessa Operation.
+この作戦は | This operation aimed to retake the mines of Central Asia and Eastern Europe,
+ジオンから | rich in precious minerals, from Zeon,
+同時に | and also to transform the military balance on the European front.
+予定 | Everything is going as planned.
+マチルダ | Matilda's unit seems to have made contact with White Base.
+後、後方 | Then we send units south from the north to disrupt the enemy's rear, and all is in place.
+何が | What is it you don't like?
+はあ | Well... White Base alone, to disrupt the rear of the right wing.
+皆さん | General, do you really think they may be Newtypes?
+報告書 | You saw the report too, didn't you?
+しかし | But is it not dangerous to call them a Newtype unit on so little data?
+だが | We can't spare any more forces from the front, though.
+ジオンの | Char, the Red Comet of Zeon... They say he is a Newtype too.
+それが | If that is true, it would be no wonder if such people appeared in our forces.
+赤い彗星すら | They drove off even the Red Comet. Let us put our hopes in their power.
+## M01_M30
+オデッサ作戦。 | The Odessa Operation.
+この作戦は | It aimed to retake the mines of Central Asia and Eastern Europe,
+ジオンから | rich in precious minerals, from Zeon,
+ヨーロッパ戦線 | and also to transform the military balance on the European front.
+予定 | Everything is going as planned. The Zeon ground forces seem to be losing strength.
+さらに | If we retake Odessa as well, we can greatly limit what they are able to do. However...
+ん?何 | Hm? What is it you don't like?
+はい | Yes, sir. It seems that Zeon has nuclear weapons at Odessa.
+ジオンに | It comes from a spy we slipped into Zeon.
+それは | Is that information reliable?
+いえ | No, it has not been confirmed yet.
+将軍 | General, until we know whether there are nuclear weapons, could we postpone the operation?
+いや | No. We cannot put off the capture of Odessa.
+これ以上 | We cannot let Zeon have any more resources.
+戦争の | To end the war early, we must do it here and now, or this operation will be meaningless.
+たとえ | Even if there are nuclear weapons, the Odessa Operation goes ahead as planned.
+## M01_M31
+オデッサの | The Battle of Odessa was over.
+もちろん | Of course, this did not mean that everything was over.
+ただ | But it is certain that the outcome of this one battle meant a great deal in this war.
+美しい | What a beautiful sunset.
+我々の | It seems to be celebrating our victory.
+これから | From here on, the war will swing quickly our way.
+はい | Yes. The remains of Zeon's ground forces do worry me, though.
+ソロモン | We must prepare thoroughly to take Solomon.
+焦る | There is no hurry. Let us wait...
+後世 | for the time to strike.
+## M01_M32
+戦いの | The initiative in the war was passing from Zeon to the Federation.
+この苦しい | To overturn this difficult situation at one stroke, Zeon's ground forces took one last gamble.
+かなりの | That is quite a large force.
+とは | Even so, it is far too small to attack the whole of Jaburo.
+狙いは | They are only after Dock A, where the spaceships are.
+はい、ホワイト | Yes. White Base was followed here, wasn't it?
+ああ | Yes... Will White Base be a nuisance forever?
+## M01_M33
+戦い時 | The initiative in the war was passing from Zeon to the Federation.
+この苦しい | To overturn this difficult situation at one stroke, Zeon's ground forces took one last gamble.
+大部隊 | A large force. Zeon seems desperate, too.
+他に | They must have had no other move left. Mere Spacenoids are nothing to fear.
+最後の悪 | One last futile struggle?
+その通り | Exactly. It is only a matter of time before they vanish from the face of the Earth.
+## M01_M34
+これまで | Thanks to all your efforts, our forces have regained the initiative in the war.
+この場を | I would like to take this opportunity to thank you.
+今後 | From now on, the battlefield will move to space. I count on you to carry on.
+ようやく | At last, the time has come to strike back.
+うん。まず | Yes. Solomon comes first.
+はい | Yes, sir. Unless we take that fortress, we cannot invade the Zeon homeland.
+ジオンは国力 | Zeon lacks national strength. If Solomon falls, might they not ask for peace talks?
+可能性は | It is possible, but I don't think things will go that smoothly.
+なぜ | Why not? Is our goal not to end the war?
+ジオンに | If Zeon survives, it will leave the seeds of trouble for later generations.
+その通り | Exactly. It would be better to crush Zeon completely...
+それでは | Then we would be no different from the Zabi family!
+我々の | Our goal is to end this war as quickly as we can.
+将軍! | General!
+うん。今 | Hm. This is no time for us to quarrel.
+ソロモンの | Let us begin the capture of Solomon.
+## M01_M35
+宇宙要塞ソロモン | The space fortress Solomon.
+難攻 | The impregnable front-line base that had protected the Zeon homeland finally fell.
+この戦い | With this victory, the Federation Forces won a foothold for invading the Zeon homeland.
+レビル | General Revil, fully prepared, launches Operation Star One.
+ジオン軍は | To meet the Federation invasion, the Zeon forces gathered their strength
+宇宙要塞ア | at the space fortress A Baoa Qu and the lunar base Granada.
+そして | And the soldiers of both sides go into battle, each with their own feelings.
+連邦と | The battle to decide between the Federation and Zeon was about to begin.
+## M01_M36
+ジオンは最終 | Even after losing A Baoa Qu, its last line of defense, Zeon did not give up its will to fight on.
+最終点 | The Solar Ray, its final checks complete,
+ジオン本国 | and Zeon's elite units gathered at the homeland and Granada
+レヴル | meet the Federation Forces led by General Revil.
+戦いは | The war was about to reach its end.
+全軍 | Attention, all forces. We now begin the final operation against the Zeon homeland.
+ジオンに | Zeon has little strength left. But they, too, will resist with all their might.
+この戦いには | We must win this battle at all costs. The fate of all mankind depends on it.
+ただ | To make the Federation's victory more certain still, I expect you all to fight your hardest.
+以上 | That is all.
+## M01_M37
+宇宙都市 | The space colony Side 3.
+宇宙の | The origin of the war, adrift in the darkness of space.
+ジオン公国を | The space colony that gave birth to the Principality of Zeon finally fell.
+激しい | After fierce fighting, the Earth Federation Forces had won the war.
+連邦政府は | To prevent a second or third Zabi family, the Federation Government built
+強力 | a powerful, centralized system of rule.
+地球圏は | The Earth Sphere came under Federation rule once more, and peace came to mankind.
+だが | But this did not mean that conflict was gone. People had only been placed
+争うこと | under an oppression that did not even let them fight.
+やがて | In time, that oppression will give birth to the sparks of a new war.
+戦後も | Warriors who go on resisting even after the war.
+最期 | Noble souls biding their time in the darkness of the shoal zones.
+そして暗黒 | And eyes that gaze at the Earth from the black of space... the Red Comet.
+なぜ | Why do people fight? Why do they go on fighting?
+だが、その | But there is no one who can answer that question.
+戦いによって | The brief flash of souls scattered by war...
+その輝き | In the shadows cast by that light, the truth lies hidden.
+人は | People seek an answer, and go on fighting,
+戦いが放つ | to see for themselves the light of the souls that war gives off, and the truth hidden there.
+やがて、戦い | In time, the history of this war will become legend,
+戦いに散った | and the souls of those who fell in it will become a myth that lights up a black history.
+=109.0-112.4 | People will go on fighting.
+=112.7-116.0 | To win eternal peace.
+## M01_M38
+我々は | We have lost a hero. But does this mean defeat?
+否 | No! It is the beginning!
+地球連邦に | Compared to the Earth Federation, Zeon's national strength is less than one thirtieth.
+にも | In spite of that, how have we been able to fight on to this day?
+諸君!我 | My people! It is because the war aims of our Principality of Zeon are just!
+私の | My brother Garma Zabi, whom you loved so well, is dead. Why?
+諸君の | Your fathers and your sons died too, before the Federation's thoughtless resistance.
+この悲しみ | We must not forget this sorrow, nor this anger!
+それを | Garma showed us that with his death!
+国民よ、悲 | People, turn your sorrow into anger and rise! Rise, my people!
+我らジオン | Never forget that we, the people of Zeon, are the chosen people!
+有領主 | We, the superior race, are the ones who can save mankind!
+=70.5-73.2 | Sieg Zeon!
+=73.5-75.2 | Sieg Zeon!
+こ、これ | Th-this is the enemy?
+何を | What is he saying? The man who is plotting the Zabi family's dictatorship!
+独裁? | Dictatorship?
+## M01_M39
+この戦いは | This war began with the selfish greed of a few.
+彼らの | Their ambition took many lives, and even now it goes on defiling our mother Earth.
+連邦軍の | Soldiers of the Federation Forces. This is indeed a bitter fight.
+だが | But the enemy is even more exhausted than we are. And they have fewer troops left than we do.

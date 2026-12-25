@@ -1,0 +1,388 @@
+ジム：スプレーガン装備	GM: Spray Gun
+ジム：バズーカ装備	GM: Bazooka
+ジム：マシンガン装備	GM: Machine Gun
+陸戦用ジム	GM Ground Use
+デザート・ジム	Desert GM
+ジム寒冷地仕様	GM Cold Districts Type
+ジム・コマンド：マシンガン装備	GM Command: Machine Gun
+ジム・コマンド：バズーカ装備	GM Command: Bazooka
+ジム・コマンド宇宙戦仕様：バズーカ装備	GM Command Space Type: Bazooka
+ジム・ライトアーマー	GM Light Armor
+ジム・スナイパーカスタム	GM Sniper Custom
+ジム・キャノン	GM Cannon
+アクア・ジム	Aqua GM
+水中型ガンダム	Waterproof Gundam
+陸戦型ジム：マシンガン装備	GM Ground Type: Machine Gun
+陸戦型ジム：ロケットランチャー装備	GM Ground Type: Rocket Launcher
+陸戦型ガンダム：マシンガン装備	Gundam Ground Type: Machine Gun
+陸戦型ガンダム：ロケットランチャー装備	Gundam Ground Type: Rocket Launcher
+陸戦型ガンダム：キャノン砲装備	Gundam Ground Type: Cannon
+ガンダムＥｚ８	Gundam Ez8
+ガンタンク	Guntank
+量産型ガンタンク	Mass-Produced Guntank
+ガンキャノン	Guncannon
+ガンキャノン重装型	Guncannon Heavy Type
+ガンキャノン量産型	Mass-Produced Guncannon
+ガンダム：ビームライフル装備	Gundam: Beam Rifle
+ガンダム：ハイパーバズーカ装備	Gundam: Hyper Bazooka
+Ｇ－３ガンダム：ビームライフル装備	G-3 Gundam: Beam Rifle
+Ｇ－３ガンダム：ハイパーバズーカ装備	G-3 Gundam: Hyper Bazooka
+フルアーマー・ガンダム	Full Armor Gundam
+バストライナー：フルアーマー・ガンダム	Bastliner: Full Armor Gundam
+ヘビー・ガンダム	Heavy Gundam
+アレックス	Alex
+アレックス：チョバム・アーマー装着型	Alex: Chobham Armor
+ザク	Zaku
+ザク・デザートタイプ	Zaku Desert Type
+ザクキャノン	Zaku Cannon
+水中用ザク	Zaku Marine Type
+ザク強行偵察型	Zaku Recon Type
+ザク・フリッパー	Zaku Flipper
+ザクタンク	Zaku Tank
+高機動型ザク	High Mobility Zaku
+サイコミュ・システム試験用ザク	Psycommu System Zaku
+サイコミュ・システム高機動試験機	Psycommu High Mobility Test Type
+プロトタイプ・グフ	Prototype Gouf
+グフ	Gouf
+グフ・カスタム	Gouf Custom
+グフ重装型	Gouf Heavy Type
+グフ飛行試験型	Gouf Flight Test Type
+プロトタイプ・ドム	Prototype Dom
+ドム	Dom
+ドム・トロピカル・テストタイプ	Dom Tropical Test Type
+ドム・トローペン	Dom Tropen
+ドワッジ	Dowadge
+ドワッジ改	Dowadge Kai
+リック・ドム	Rick Dom
+ゲルググ	Gelgoog
+ゲルググ先行量産型	Gelgoog Early Type
+ゲルググ（量産型）	Gelgoog (Mass-Produced)
+ゲルググ高機動型	Gelgoog High Mobility Type
+ゲルググ・キャノン	Gelgoog Cannon
+ゲルググＭ（マリーネ）	Gelgoog M (Marine)
+ゲルググＭ指揮官機	Gelgoog M Commander Type
+ゲルググＪ（イェーガー）	Gelgoog J (Jaeger)
+ギャン	Gyan
+ギャン（試作型）	Gyan (Prototype)
+ギャン先行量産型	Gyan Early Type
+ギャン（量産型）	Gyan (Mass-Produced)
+ギャン高機動型	Gyan High Mobility Type
+ギャン・キャノン	Gyan Cannon
+ギャンＭ（マリーネ）	Gyan M (Marine)
+ギャンＭ指揮官機	Gyan M Commander Type
+ギャンＫ（クリーガー）	Gyan K (Krieger)
+ザメル	Zamel
+ケンプファー：ショットガン装備	Kampfer: Shotgun
+ケンプファー：バズーカ装備	Kampfer: Bazooka
+ジオング	Zeong
+パーフェクト・ジオング	Perfect Zeong
+ジオング（頭部パーツ）	Zeong (Head)
+高機動型ジオング	High Mobility Zeong
+ゴッグ	Gogg
+ハイゴッグ	Hygogg
+アッガイ	Acguy
+ズゴック	Z'Gok
+ズゴックＳ型（指揮官用）	Z'Gok S (Commander)
+ズゴックＥ	Z'Gok E
+ゾック	Zock
+アッザム	Adzam
+ザクレロ	Zakrello
+ビグロ	Bigro
+ヴァル・ヴァロ	Val Varo
+グラブロ	Grabro
+ビグ・ザム	Big Zam
+ブラウ・ブロ	Braw Bro
+エルメス	Elmeth
+アプサラス	Apsalus
+アプサラス（試験型）	Apsalus (Test Type)
+アプサラスⅡ（試験型）	Apsalus II (Test Type)
+アプサラスⅢ（完成型）	Apsalus III (Completed)
+戦闘ポッド・ボール	Ball Combat Pod
+戦闘ポッド・ボール（Ｋ型）	Ball Combat Pod (Type K)
+連邦軍主力戦車６１式戦車	Type 61 Main Battle Tank
+装甲兵員輸送車ホバー・トラック	Hover Truck
+ビッグ・トレー級陸戦艇	Big Tray-class Land Battleship
+公国軍主力戦車マゼラ・アタック	Magella Attack Battle Tank
+ギャロップ級陸戦艇	Gallop-class Land Battleship
+ダブデ級陸戦艇	Dabude-class Land Battleship
+多目的戦闘機コア・ファイター	Core Fighter
+長距離支援戦闘機コア・ブースター	Core Booster
+支援用重戦闘機Ｇファイター	G-Fighter
+長距離重爆撃機Ｇアーマー	G-Armor
+支援戦闘爆撃機Ｇスカイ	G-Sky
+重戦車Ｇブル	G-Bull
+ガンダムＭＡ形態	Gundam MA Mode
+ミサイル・ホバークラフト機ファンファン	Fanfan Missile Hovercraft
+汎用戦闘機トリアーエズ	Toriares Multirole Fighter
+防空用高高度格闘戦用戦闘機ＴＩＮコッド	Tin Cod Interceptor
+宇宙空間用戦闘機セイバーフィッシュ	Saberfish Space Fighter
+戦闘爆撃機フライ・マンタ	Fly Manta Fighter-Bomber
+重爆撃機デプ・ロッグ	Depp Rog Heavy Bomber
+対潜攻撃機ドン・エスカルゴ	Don Escargot Sub Hunter
+連絡機ディッシュ	Dish Liaison Craft
+突撃艇パブリク	Public Assault Boat
+輸送機ミデア	Midea Transport
+戦闘機ドップ	Dopp Fighter
+ド・ダイＧＡ型（対地攻撃機）	Do-Dai GA (Ground Attack)
+ド・ダイＹＳ型（要撃爆撃機）	Do-Dai YS (Fighter-Bomber)
+偵察機ルッグン	Luggun Recon Craft
+宇宙高速重戦闘爆撃機ガトル	Gattle Space Fighter-Bomber
+突撃艇ジッコ	Jicco Assault Boat
+大型輸送機ファット・アンクル	Fat Uncle Transport
+ガウ級攻撃空母	Gaw-class Attack Carrier
+コムサイ大気圏突入カプセル	Komusai Re-entry Capsule
+コロンブス級宇宙輸送艦	Columbus-class Transport
+サラミス級宇宙巡洋艦	Salamis-class Cruiser
+サラミス級宇宙巡洋艦（後期生産型）	Salamis-class Cruiser (Late)
+マゼラン級宇宙戦艦	Magellan-class Battleship
+マゼラン級宇宙戦艦（後期生産型）	Magellan-class Battleship (Late)
+ペガサス級強襲揚陸艦ペガサス	Pegasus-class: Pegasus
+ペガサス級強襲揚陸艦ホワイトベース	Pegasus-class: White Base
+パプワ級補給艦	Papua-class Supply Ship
+ムサイ級軽巡洋艦	Musai-class Light Cruiser
+ムサイ級軽巡洋艦（コムサイ分離中）	Musai-class (Komusai Detached)
+ムサイ級軽巡洋艦ファルメル	Musai-class: Falmel
+ザンジバル級機動巡洋艦	Zanzibar-class Mobile Cruiser
+チベ級高速重巡洋艦	Chivvay-class Heavy Cruiser
+グワジン級大型戦艦	Gwazine-class Battleship
+ドロス級大型輸送空母	Dolos-class Carrier
+Ｕ型潜水艦	U-type Submarine
+Ｍ型潜水艦	M-type Submarine
+ユーコン級潜水艦	Jukon-class Submarine
+マッド・アングラー級潜水母艦	Mad Angler-class Submarine
+ＨＬＶ（大重量離昇機）	HLV (Heavy Lift Vehicle)
+防衛隊（連邦軍・戦闘用バギー）	Defense Unit (Federation Buggy)
+防衛隊（ジオン軍・戦闘用バギー）	Defense Unit (Zeon Buggy)
+防衛要塞	Defense Fortress
+防衛衛星（連邦軍・攻撃衛星）	Defense Satellite (Federation)
+防衛衛星（ジオン軍・攻撃衛星）	Defense Satellite (Zeon)
+ガンダム高機動型	Gundam High Mobility Type
+レビル	Revil
+ティアンム	Tianem
+エルラン	Elran
+ゴップ	Gopp
+アントニオ・カラス	Antonio Karas
+パオロ・カシアス	Paolo Cassius
+ワッケイン	Wakkein
+リ－ド	Reed
+ウッディ・マルデン	Woody Malden
+マチルダ・アジャン	Matilda Ajan
+スレッガ－・ロウ	Sleggar Law
+ブライト・ノア	Bright Noa
+リュウ・ホセイ	Ryu Jose
+アムロ・レイ	Amuro Ray
+カイ・シデン	Kai Shiden
+ハヤト・コバヤシ	Hayato Kobayashi
+ミライ・ヤシマ	Mirai Yashima
+セイラ・マス	Sayla Mass
+フラウ・ボゥ	Fraw Bow
+ジョブ・ジョン	Job John
+デン・バザ－ク	Den Bazaak
+テネス・Ａ・ユング	Tenneth A. Jung
+リド・ウォルフ	Lydo Wolf
+ギャリ－・ロジャ－ス	Gary Rogers
+フランシス・バックマイヤ－	Francis Bachmeier
+テキサン・ディミトリ－	Texan Dimitry
+ハインツ・ベア	Heinz Baer
+ロン・コウ	Lon Kou
+イ－サン・ライヤ－	Ethan Ryer
+コジマ	Kojima
+ジタン・ニッカ－ド	Jidan Nickard
+シロ－・アマダ	Shiro Amada
+カレン・ジョシュワ	Karen Joshua
+テリ－・サンダ－スＪｒ．	Terry Sanders Jr.
+エレドア・マシス	Eledore Massis
+ミケル・ニノリッチ	Michel Ninorich
+クリスチ－ナ・マッケンジ－	Christina MacKenzie
+ジョン・コ－ウェン	John Kowen
+エイパ－・シナプス	Eiphar Synapse
+サウス・バニング	South Burning
+ベルナルド・モンシア	Bernard Monsha
+アルファ・Ａ・ベイト	Alpha A. Bate
+チャップ・アデル	Chap Adel
+ディック・アレン	Dick Allen
+ラバン・カ－クス	Rabban Kirks
+コウ・ウラキ	Kou Uraki
+チャック・キ－ス	Chuck Keith
+グリ－ン・ワイアット	Green Wyatt
+ジ－ン・コリニ－	Gene Coliny
+ナカッハ・ナカト	Nakahha Nakato
+ジャミトフ・ハイマン	Jamitov Hymem
+バスク・オム	Bask Om
+ジャマイカン・ダニンガン	Jamaican Daninghan
+ヤザン・ゲ－ブル	Yazan Gable
+ライラ・ミラ・ライラ	Lila Milla Rira
+ブレックス・フォ－ラ－	Blex Forer
+ヘンケン・ベッケナ－	Henken Bekkener
+ジャック・ベア－ド	Jack Bayard
+アダム・スティングレイ	Adam Stingray
+ギレン・ザビ	Gihren Zabi
+ドズル・ザビ	Dozle Zabi
+キシリア・ザビ	Kycilia Zabi
+ガルマ・ザビ	Garma Zabi
+コンスコン	Conscon
+ラコック	La Coque
+ドレン	Dren
+デニム	Denim
+ジ－ン	Gene
+スレンダ－	Slender
+ガデム	Gadem
+ランバ・ラル	Ramba Ral
+クランプ	Clamp
+アコ－ス	Acous
+コズン・グラハム	Cozun Graham
+クラウレ・ハモン	Crowley Hamon
+シャア・アズナブル	Char Aznable
+シャリア・ブル	Challia Bull
+ララァ・スン	Lalah Sune
+クスコ・アル	Kusko Al
+トワニング	Twanning
+バロム	Barom
+マ・クベ	M'Quve
+ウラガン	Uragang
+ガイア	Gaia
+オルテガ	Ortega
+マッシュ	Mash
+フラナガン・ブ－ン	Flanagan Boone
+ボラスキニフ	Boraskyniv
+アカハナ	Akahana
+トクワン	Tokwan
+デミトリ－	Demitry
+シムス・アル・バハロフ	Simus Al Bakharov
+マリガン	Mulligan
+ダロタ	Darota
+ククルス・ドアン	Cucuruz Doan
+ロバ－ト・ギリアム	Robert Gilliam
+エリオット・レム	Elliot Rem
+ブレニフ・オグス	Brenev Auggs
+ギャビ－・ハザ－ド	Gabby Hazard
+ロイ・グリンウッド	Roy Greenwood
+ジョニ－・ライデン	Johnny Ridden
+シン・マツナガ	Shin Matsunaga
+イアン・グレ－デン	Ian Graden
+マサヤ・ナカガワ	Masaya Nakagawa
+ト－マス・クルツ	Thomas Kurtz
+ジェラルド・サカイ	Gerald Sakai
+ギニアス・サハリン	Ginias Sahalin
+アイナ・サハリン	Aina Sahalin
+ノリス・パッカ－ド	Norris Packard
+マサド	Masad
+ユ－リ・ケラ－ネ	Yuri Kellerne
+ボ－ン・アブスト	Bone Abust
+バリ－	Barry
+ルネン	Lunen
+トップ	Topp
+デル	Dell
+アス	Ath
+フォン・ヘルシング	Von Helsing
+キリング	Killing
+シュタイナ－・ハ－ディ－	Steiner Hardy
+ミハイル・カミンスキ－	Mikhail Kaminsky
+ガブリエル・ラミレス・ガルシア	Gabriel Ramirez Garcia
+アンディ・ストロ－ス	Andy Strauss
+バ－ナ－ド・ワイズマン	Bernard Wiseman
+ノイエン・ビッタ－	Neuen Bitter
+ウォルフガング・ヴァ－ル	Wolfgang Wahl
+ドライゼ	Dreyse
+アダムスキ－	Adamski
+ゲイリ－	Gary
+エギ－ユ・デラ－ズ	Aiguille Delaz
+アナベル・ガト－	Anavel Gato
+ヴィリィ・グラ－ドル	Willy Gradle
+ケリィ・レズナ－	Kelley Layzner
+カリウス	Karius
+シ－マ・ガラハウ	Cima Garahau
+デトロ－フ・コッセル	Detrow Kossel
+クルト	Kurt
+ユ－リ－・ハスラ－	Yuri Hasler
+ロンメル	Rommel
+パプテマス・シロッコ	Paptimus Scirocco
+ハマ－ン・カ－ン	Haman Karn
+カミ－ユ・ビダン	Kamille Bidan
+フォウ・ムラサメ	Four Murasame
+テム・レイ	Tem Ray
+黒い三連星	Black Tri-Stars
+ジブラルタル	Gibraltar
+スカンジナビア	Scandinavia
+ドーバー海峡	Strait of Dover
+シベリア	Siberia
+シルクロード	Silk Road
+コーカサス	Caucasus
+パレスチナ	Palestine
+チュニジア	Tunisia
+イエメン	Yemen
+アラビア海	Arabian Sea
+南大西洋	South Atlantic
+南インド洋	South Indian Ocean
+マダガスカル	Madagascar
+インドネシア	Indonesia
+インパール	Imphal
+マラッカ海峡	Strait of Malacca
+アラスカ	Alaska
+カムチャッカ	Kamchatka
+マリアナ	Marianas
+ニューギニア	New Guinea
+フィジー	Fiji
+南太平洋	South Pacific
+北東太平洋	Northeast Pacific
+東太平洋	East Pacific
+マイアミ	Miami
+ペルー	Peru
+カナダ	Canada
+アメリカ	America
+メキシコ	Mexico
+バミューダ海域	Bermuda Waters
+グリーンランド	Greenland
+マディラ	Madeira
+北大西洋	North Atlantic
+大西洋	Atlantic
+オデッサ	Odessa
+ベルファスト	Belfast
+ジャブロー	Jaburo
+ペキン	Beijing
+キリマンジャロ	Kilimanjaro
+キャリフォルニア	California
+ニューヤーク	New York
+トリントン	Torrington
+ハワイ	Hawaii
+マドラス	Madras
+ダカール	Dakar
+ルナツー	Luna II
+ムーア	Moore
+リーア	Riah
+ソロモン	Solomon
+ア・バオア・クー	A Baoa Qu
+グラナダ	Granada
+ザーン	Zahn
+ルウム	Loum
+ムンゾ	Munzo
+月都市	Lunar Cities
+情　報	Info
+軍　事	Military
+生　産	Prod.
+開　発	Dev.
+政　策	Policy
+作　戦	Ops
+魅　力	Charm
+指　揮	Cmd.
+策　略	Strat.
+射　撃	Shoot
+格　闘	Melee
+耐　久	Dur.
+反　応	React
+ターン	Turn
+タ－ン	Turn
+疲　労	Fatigue
+士　気	Morale
+ルート	Route
+軍　　	 army
+Ａ・Ｌ	A-Leader
+Ｐ・Ｌ	P-Leader
+ﾙﾅﾁﾀﾘｭｳﾑ	Luna Titanium
+ｴﾈﾙｷﾞｰCAP	Energy CAP
+ﾏｸﾞﾈｯﾄｺｰﾃｨﾝｸﾞ	Magnet Coating
+ﾐﾉﾌｽｷｰｸﾗﾌﾄ	Minovsky Craft
+ｻｲｺﾐｭ	Psycommu
+ｱｲﾌｨｰﾙﾄﾞ	I-Field
+　策	Strat.
+陸・空	Land/Air

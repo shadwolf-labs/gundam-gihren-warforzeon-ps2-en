@@ -1,0 +1,29 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+work/
+captures/
+out/
+release/
+script/*.xlsx
+script/jp/
+script/batches/
+script/pics/
+# working notes and private tools
+CLAUDE.md
+CLAUDE_CODE_PROMPT.md
+REVIEW_LOG.md
+docs/progress.md
+docs/PLAN.md
+tools/re/*.py
+tools/deltapatcher_test.ps1
+tools/batches.py
+# programs, Python
+*.exe
+*.dll
+__pycache__/
+*.pyc
