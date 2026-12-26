@@ -5,6 +5,9 @@ This is an English fan translation of *Kidou Senshi Gundam: Gihren no Yabou - Ze
 strategy game of the One Year War: you lead Zeon, the Federation or an army of your own, research and build mobile suits,
 answer your officers' proposals and decide how history goes.
 
+The companion disc in English: [Strategy Instructions](https://github.com/shadwolf-labs/gundam-gihren-warforzeon-guide-ps2-en)
+(movies, puzzle, new scenarios and save data for this game).
+
 **Current version: 1.0** (25 December 2026). Download it from [Releases](../../releases/latest).
 
 Also known as: Gihren no Yabou: Zeon Dokuritsu Sensouki, Giren's Ambition: Zeon Independence War, Giren's Greed.
