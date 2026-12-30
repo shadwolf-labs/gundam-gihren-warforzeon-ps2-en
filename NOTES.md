@@ -24,6 +24,11 @@
   ZZZPS2.MIF index (same record shape as this game's MKD header) + ZZZPS2*.MKD with "SD0"-compressed blocks.
   All three Gihren projects share MKD tools and one glossary - check its NOTES.md before cracking MKD here.
 
+## Companion disc (added 2026-12-26)
+- `..\Mobile Suit Gundam Gihren’s Ambition War for Zeon Independence Strategy Instructions` = the Kouryaku Shireisho
+  disc (SLPS-25212): one ZZZZZZZ0.MKD (39 MB, same container family) + 86 movies. It copies this project's MKD tools
+  and glossary; compare its movies with this game's to share subtitles.
+
 ## Text = plain Shift-JIS in the unpacked files
 - 09DF-1361 voiced event lines (2,330 files): TX extra glyphs, u32 size + SRF text, PAK mouth movement, VAGp voice; several SRF/PAK/VAG sets per file possible.
   The SRF text is shown on screen: voice clips already have text.
